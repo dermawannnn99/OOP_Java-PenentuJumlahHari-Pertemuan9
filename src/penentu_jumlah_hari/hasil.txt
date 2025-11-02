@@ -1,0 +1,3 @@
+Jumlah hari pada bulan Januari tahun 2019 adalah 31
+Jumlah hari pada bulan Juni tahun 2019 adalah 30
+Jumlah hari pada bulan Januari tahun 2020 adalah 31
